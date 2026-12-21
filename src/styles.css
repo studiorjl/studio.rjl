@@ -1082,6 +1082,17 @@ main section.faq-list {
   background: var(--pale-ivory);
 }
 
+.booking-support {
+  margin: 18px auto 0;
+  text-align: center;
+}
+
+.booking-support a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
 .article-page .article-hero {
   display: block;
   width: min(620px, 100%);
