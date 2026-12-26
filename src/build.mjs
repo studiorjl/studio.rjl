@@ -1293,10 +1293,10 @@ function bookingPage() {
   const body = `
     <header class="page-header">
       <h1>bookings</h1>
-      <p>a complimentary brand strategy call — free, honest, with no obligation to continue.</p>
-      <p>bring your brand, your project, or the idea you keep circling back to. you will receive an honest appraisal of where your brand stands, and clear direction on where it could go next — insight that is yours to keep, either way.</p>
-      <iframe class="booking-frame" title="studio rjl booking calendar" src="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0MBxtDccYFfgN_GFlpT0uKReKg6tT77itlql8P3FYlpj9yTO84euJmikEFJSvAJy88fNNJgT3t"></iframe>
-      <p class="booking-support"><a href="mailto:hello@studiorjl.com">can't find a time? Email us and we will arrange a time.</a></p>
+      <p>complimentary 20 minute brand strategy call.<br>
+a free, honest conversation to determine what you need and if our studio is the right creative partner for you. <br> this call is intended to be insightful with no obligation to continue.</p>
+<p class="booking-support"><a href="mailto:hello@studiorjl.com">can't find a time? Email us and we will arrange a time.</a></p>
+<iframe class="booking-frame" title="studio rjl booking calendar" src="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0MBxtDccYFfgN_GFlpT0uKReKg6tT77itlql8P3FYlpj9yTO84euJmikEFJSvAJy88fNNJgT3t"></iframe>
     </header>
   `;
 
